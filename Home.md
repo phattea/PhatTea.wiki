@@ -2,7 +2,7 @@
 
 **Recipes**
 
-recipes and nutrition facts are under "code", named after their flavors and version numbers
+recipes and nutrition facts are under "code", named after their flavors and version numbers (still under progress)
 
 **want to suggest changes or improvements?**
 
